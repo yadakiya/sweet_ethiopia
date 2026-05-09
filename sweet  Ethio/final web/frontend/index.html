@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Ethiopia - Pastries & Cakes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-birthday-cake"></i>
+                <span>Sweet Ethiopia</span>
+            </div>
+            
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <nav class="mobile-nav" id="mobileNav">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="slide-up">Welcome to Sweet Ethiopia</h1>
+            <p class="slide-up delay-1">Indulge in the finest artisan pastries, cakes, and desserts made with love and traditional Ethiopian flavors.</p>
+            <a href="menu.html" class="btn pulse-animation">View Our Menu</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title fade-in">Why Choose Sweet Ethiopia</h2>
+            <div class="features-container">
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Made with Love</h3>
+                    <p>Every pastry is crafted with passion and attention to detail, using the finest ingredients.</p>
+                </div>
+                
+                <div class="feature-card fade-in delay-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>We use only the freshest, locally sourced ingredients to create our delicious treats.</p>
+                </div>
+                
+                <div class="feature-card fade-in delay-2">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Traditional Recipes</h3>
+                    <p>Our recipes blend traditional Ethiopian flavors with modern pastry techniques.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <div class="container">
+            <h2 class="section-title fade-in">Our Specialties</h2>
+            <div class="products-container">
+                <div class="product-card fade-in">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&auto=format&fit=crop&w=774&q=80');"></div>
+                    <div class="product-info">
+                        <h3>Traditional Honey Cake</h3>
+                        <p>A delicious cake made with pure Ethiopian honey and spices</p>
+                        <div class="price"> 400 ETB</div>
+                    </div>
+                </div>
+                
+                <div class="product-card fade-in delay-1">
+                    <div class="product-img" style="background-image: url('c3.jpg');"></div>
+                    <div class="product-info">
+                        <h3>Ethiopian Spiced Pastries</h3>
+                        <p>Flaky pastries filled with traditional spices and nuts</p>
+                        <div class="price">600 ETB</div>
+                    </div>
+                </div>
+                
+                <div class="product-card fade-in delay-2">
+                    <div class="product-img" style="background-image: url('c4.jpg');"></div>
+                    <div class="product-info">
+                        <h3>Artisan Cupcakes</h3>
+                        <p>Moist cupcakes with Ethiopian coffee frosting</p>
+                        <div class="price"> 350 ETB
+
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card fade-in delay-3">
+                    <div class="product-img" style="background-image: url('C5.jpg');"></div>
+                    <div class="product-info">
+                        <h3>Custom Celebration Cakes</h3>
+                        <p>Beautiful cakes designed for your special occasions</p>
+                        <div class="price">2000 ETB</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title fade-in">What Our Customers Say</h2>
+            <div class="testimonials-container">
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-content">
+                        <p>"The honey cake is absolutely divine! It reminds me of my grandmother's baking back in Ethiopia."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Meseret A.</h4>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card fade-in delay-1">
+                    <div class="testimonial-content">
+                        <p>"I ordered a custom cake for my daughter's birthday and it was both beautiful and delicious!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Abebe T.</h4>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <div class="footer-logo">Sweet Ethiopia</div>
+                    <p>We create delightful pastries and cakes that combine traditional Ethiopian flavors with modern pastry art.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i>  Tewdros Square, Addis Ababa</p>
+                    <p><i class="fas fa-phone"></i> +251 123 456 789</p>
+                    <p><i class="fas fa-envelope"></i> info@sweetethiopia.com</p>
+                    <p><i class="fas fa-clock"></i> Mon-Sat: 8am-8pm, Sun: 10am-6pm</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 Sweet Ethiopia Cake & Pastry Shop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
